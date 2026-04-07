@@ -1,0 +1,125 @@
+html{
+    background-color: rgb(107, 124, 75);
+}
+
+header img{
+    margin-left: 350px;
+    height: 50%;
+    width: 50%;
+    display: block;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+}
+
+.para{
+    background-color: rgba(241, 241, 241, 0.624);
+    font-family:'Times New Roman', Times, serif;
+    text-align: justify;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    letter-spacing: 2px;
+    line-height: 20px;
+    border: 20px;
+    width: 28%;
+    padding: 20px;
+    margin-top: 0px;
+    margin-left: 350px;
+
+}
+
+nav{
+    background-color: rgba(0, 255, 128, 0.886);
+    font-weight: bolder;
+    margin-left: 350px;
+    text-align: center;
+    padding: 23px;
+    width: 46.9%;
+    border-bottom-right-radius: 15px;
+
+}
+
+a{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: none;
+    color: black;
+}
+.a1{
+    margin-right: 100px;
+}
+
+.a2{
+    margin-left: 100px;
+}
+
+.imagefix{border-radius: 5px;
+    margin-left: 130px;
+    width: 150px;
+    height: 150px;
+}
+
+.imagefix2{border-radius: 5px;
+    margin-left: 55px;
+    width: 300px;
+    height: 180px;
+}
+
+.para{
+    background-color: rgba(241, 241, 241, 0.624);
+    font-family:'Times New Roman', Times, serif;
+    text-align: justify;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    letter-spacing: 2px;
+    line-height: 20px;
+    border: 20px;
+    width: 28%;
+    padding: 20px;
+    margin-top: 0px;
+    margin-left: 350px;
+}
+
+.aside1{
+    border-bottom-right-radius: 15px;
+    border-radius: 5px;
+    position: absolute;
+    margin-top: 10px;
+    margin-left: 846px;
+    width: 200px;
+    height: 320px;
+}
+
+.aside2{
+    background-color: rgba(255, 248, 220, 0.706);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 15.2%;
+    padding: 20px;
+    position: absolute;
+    margin-left: 815px;
+    margin-top: 350px;
+    border-radius: 15px;line-height: 20px;
+}
+
+.fb{
+    margin-left: 485px;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    position: absolute;
+    
+}
+
+.ig{
+    margin-left: 663px;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.BS{
+    margin-left: 840px;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+
+}
